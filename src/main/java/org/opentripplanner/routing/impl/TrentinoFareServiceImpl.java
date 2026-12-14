@@ -268,6 +268,7 @@ public class TrentinoFareServiceImpl extends DefaultFareServiceImpl {
             add("3310");
             add("3312");
             add("3320");
+            add("3542");
             add("3030");
             add("3040");
         }};
